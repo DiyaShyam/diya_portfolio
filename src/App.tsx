@@ -181,9 +181,7 @@ export default function App() {
             <div className="mt-8 flex flex-wrap gap-3"><a className="button primary" href="#work">Explore My Work <span aria-hidden="true">↘</span></a><a className="button outline" href="#contact">Let’s Work Together <span aria-hidden="true">↗</span></a></div>
           </div>
           <div className="portrait-wrap">
-            <div className="eyebrow flex justify-end gap-2 pb-3"><span>Personal archive</span></div>
             <Placeholder id="portrait" label="Portrait of Diya" tone="portrait" />
-            <div className="eyebrow flex justify-between gap-3 pt-3"><span>Diya Abdul Shyam</span><span>VIT Vellore, India</span></div>
           </div>
         </div>
         <div className="hero-footer"><a className="eyebrow" href="#about">↓ &nbsp; Scroll to explore</a><span className="eyebrow hidden sm:inline">Code &nbsp; / &nbsp; Creativity &nbsp; / &nbsp; Curiosity</span></div>
