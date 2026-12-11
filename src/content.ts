@@ -1,6 +1,6 @@
 export const images: Record<string, string> = { portrait: '/diya.png', school: '/about/school.jpg', college: '/about/college.jpg', water: '/projects/water.jpg',
   sensor: '/projects/sensor.jpg',
-  flight: '/projects/flight.jpg',
+  flight: '/projects/flights.jpg',
   records: '/projects/records.jpg',
   teded: '/activities/teded.jpg',
   hosting: '/activities/hosting.jpg',
