@@ -1,0 +1,10 @@
+{
+  "description": "A responsive portfolio showcasing Diya Abdul Shyam’s skills, projects, education, and experience to help recruiters and businesses explore her work and connect for collaborations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
