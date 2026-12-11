@@ -71,7 +71,7 @@ function ProjectsFan() {
   const word = [...'PROJECTS'], p = projects[act]
   return <section id="work" tabIndex={-1} ref={root} className="fan" style={{ height: `${100 + n * 80}vh` }}>
     <div className="fan-pin">
-      <div className="fan-top"><span>Welcome<br />to my</span><span>Diya Abdul Shyam</span><span>Selected work<br />{number(act + 1)} / {number(n)}</span></div>
+      <div className="fan-top"><span>Welcome<br />to my</span><span>Selected work<br />{number(act + 1)} / {number(n)}</span></div>
       <div className="fan-bar" aria-hidden="true" />
       <h2 className="fan-title" aria-label="Projects">{[0, 1].map(r => <span key={r} aria-hidden="true" className={`fan-row ${r ? 'out' : ''}`}>{word.map((c, k) => <i key={k} style={css({ '--k': k })}>{c}</i>)}</span>)}</h2>
       <div className="fan-cards">{projects.map((q, i) => <button key={q.tone} className="fan-card" aria-current={i === act} aria-label={`Show project: ${q.title}`} style={css({ '--i': i })} onClick={() => jump(i)}>
