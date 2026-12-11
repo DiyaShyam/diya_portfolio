@@ -6,3 +6,9 @@ diya.png -filter -diff -merge -text
 about/school.jpg -filter -diff -merge -text
 about/college.jpg -filter -diff -merge -text
 activities/hackathon.jpg -filter -diff -merge -text
+
+# Portfolio PDF reports served directly by Vercel
+reports/flight_report.pdf -filter -diff -merge -text
+reports/posture_report.pdf -filter -diff -merge -text
+reports/records_report.pdf -filter -diff -merge -text
+reports/water-report.pdf -filter -diff -merge -text
