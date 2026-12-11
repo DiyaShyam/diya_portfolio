@@ -64,4 +64,22 @@ export const activities = [
   { key: 'prefect', title: 'Student Council House Prefect', detail: '', about: 'Served as a House Prefect, taking responsibility for coordinating house activities, encouraging student participation and supporting teamwork and discipline among fellow students. This role helped me develop leadership, responsibility and organisational skills.' },
   { key: 'hackathons', title: 'Hackbattle and 24 hour Hackathons', detail: '', about: 'Participated in hackathons, collaborating with peers to brainstorm ideas, solve real-world problems and develop innovative solutions. These experiences strengthened my problem-solving, teamwork and technical skills.' },
   { key: 'riviera', title: 'Riviera ’27 Publicity and Marketing Committee', detail: 'VIT', about: 'As a member of the Publicity and Marketing Committee for Riviera, VIT’s annual international sports and cultural festival, I contributed to promoting events, creating buzz across campus and encouraging student participation. It was a great opportunity to experience the planning and publicity behind a large-scale university festival while developing my creativity, communication and teamwork skills.' },
+  {
+  key: 'csi',
+  title: 'CSI VIT Vellore Chapter – Junior Core (Management)',
+  detail: 'Computer Society of India, VIT Vellore Chapter',
+  about: 'Proud to be part of the Junior Core team of the Computer Society of India (CSI), VIT Vellore Chapter, in the Management domain. Being involved in the chapter gives me the opportunity to contribute to the planning and coordination of activities, support events and initiatives, and collaborate with fellow members. It is an experience that allows me to explore the organisational side of student communities while strengthening my teamwork, communication and management skills.'
+},
+{
+  key: 'siam',
+  title: 'SIAM VIT Vellore – Junior Core',
+  detail: 'Society for Industrial and Applied Mathematics',
+  about: 'Part of the Junior Core team of the Society for Industrial and Applied Mathematics (SIAM), VIT Vellore Student Chapter. Exploring the intersection of mathematics, computing and real-world applications while being part of an academic student community.'
+},
+{
+  key: 'technomax',
+  title: 'IT Support Intern – TECHNOMAX Middle East Engg LLC',
+  detail: 'Summer Internship',
+  about: 'Gained first-hand exposure to IT support within a professional workplace, while also exploring the organisation’s business workflows and day-to-day operations. Learned about industry-specific operational tools and drilling equipment, gaining a broader understanding of how technology, equipment and business functions work together to keep an organisation running smoothly.'
+},
 ]
