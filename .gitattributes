@@ -144,3 +144,9 @@
 *.stl                filter=lfs diff=lfs merge=lfs -text
 *.nc                 filter=lfs diff=lfs merge=lfs -text
 *.mat                filter=lfs diff=lfs merge=lfs -text
+
+# Project images served directly by Vercel
+public/projects/water.jpg -filter -diff -merge -text
+public/projects/sensor.jpg -filter -diff -merge -text
+public/projects/flights.jpg -filter -diff -merge -text
+public/projects/records.jpg -filter -diff -merge -text
